@@ -5,6 +5,8 @@ target/
 .kotlin
 
 ### IntelliJ IDEA ###
+chat_log.txt
+facts.txt
 .idea/
 .idea/modules.xml
 .idea/jarRepositories.xml

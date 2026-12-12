@@ -12,6 +12,7 @@ import java.net.http.HttpResponse;
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 
 
+
 public class WeatherTools {
     @JsonIgnoreProperties(ignoreUnknown = true)
     record GeoResponse(List<GeoResult> results) {}
